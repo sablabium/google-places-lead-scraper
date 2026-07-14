@@ -1,5 +1,17 @@
-# Default ignored files
-/shelf/
-/workspace.xml
-# Editor-based HTTP Client requests
-/httpRequests/
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyCharm Workspace Settings
+.idea/
+
+# Virtual Environments
+venv/
+env/
+.env
+
+
+# Generated Data Outputs
+*.xlsx
+*.csv
