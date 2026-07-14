@@ -16,9 +16,4 @@ Originally designed to locate offline restaurants across the UAE for digital mar
 * `pandas` and `openpyxl` (for Excel generation)
 * A valid Google Cloud API Key with the **Places API (New)** enabled.
 
-## Setup & Usage
 
-1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/YourUsername/offline-leads-extractor.git](https://github.com/YourUsername/offline-leads-extractor.git)
-   cd offline-leads-extractor
